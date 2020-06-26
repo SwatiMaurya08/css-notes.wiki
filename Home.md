@@ -10,4 +10,4 @@
 10. [CSS Cursors and Outlines](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Cursors-and--Outlines)
 11. [CSS Positioning and Visibility](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Positioning-and-Visibility/_edit)
 12. [CSS Layers and Pseudo Classes](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Pseudo-Classes-and-Layers)
-13. [CSS3](https://github.com/SwatiMaurya08/css-notes/wiki/CSS3)
+13. [CSS3 Introduction](https://github.com/SwatiMaurya08/css-notes/wiki/CSS3)
