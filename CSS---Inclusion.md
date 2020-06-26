@@ -80,6 +80,28 @@ Now you can include this file mystyle.css in any HTML document as follows −
 </head>
 ```
 
+### Imported CSS - @import Rule
 
+`@import` is used to import an external stylesheet in a manner similar to the `<link>` element. Here is the generic syntax of @import rule.
+```html
+<head>
+   @import "URL";
+</head>
+```
+Here URL is the URL of the style sheet file having style rules. You can use another syntax as well −
+```html
+<head>
+   @import url("URL");
+</head>
+```
+
+Example
+
+Following is the example showing you how to import a style sheet file into HTML document −
+```html
+<head>
+   @import "mystyle.css";
+</head>
+```
 
 
