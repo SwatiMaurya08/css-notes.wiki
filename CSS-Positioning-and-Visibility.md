@@ -45,8 +45,8 @@ You may choose to use the visibility property to hide error messages that are on
 **NOTE** − Remember that the source code will still contain whatever is in the invisible paragraph, so you should not use this to hide sensitive information such as credit card details or passwords.
 
 
-1. visible - The box and its contents are shown to the user.
-2. hidden - The box and its content are made invisible, although they still affect the layout of the page.
-3. collapse - This is for use only with dynamic table columns and row effects.
+1. **visible** - The box and its contents are shown to the user.
+2. **hidden** - The box and its content are made invisible, although they still affect the layout of the page.
+3. **collapse** - This is for use only with dynamic table columns and row effects.
 
 
