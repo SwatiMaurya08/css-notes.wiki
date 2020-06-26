@@ -104,4 +104,9 @@ Following is the example showing you how to import a style sheet file into HTML 
 </head>
 ```
 
+## CSS Comments
+
+Many times, you may need to put additional comments in your style sheet blocks. So, it is very easy to comment any part in style sheet. You can simple put your comments inside /*.....this is a comment in style sheet.....*/.
+
+You can use /* ....*/ to comment multi-line blocks in similar way you do in C and C++ programming languages.
 
