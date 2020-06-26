@@ -7,3 +7,4 @@
 7. [CSS Images and Links](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Images-and-Links)
 8. [CSS Tables and Borders](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Tables-and-Borders)
 9. [CSS Lists and Paddings](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Lists-and--Padding)
+10. [CSS Cursors and Outlines](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Cursors-and--Outlines)
