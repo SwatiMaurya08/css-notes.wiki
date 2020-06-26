@@ -2,4 +2,6 @@
 2. [CSS Syntax](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Syntax)
 3. [CSS Inclusion](https://github.com/SwatiMaurya08/css-notes/wiki/CSS---Inclusion)
 4. [CSS Colors](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Colors)
+5. [CSS Backgrounds](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Background)
+
 
