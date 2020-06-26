@@ -3,5 +3,6 @@
 3. [CSS Inclusion](https://github.com/SwatiMaurya08/css-notes/wiki/CSS---Inclusion)
 4. [CSS Colors](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Colors)
 5. [CSS Backgrounds](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Background)
+6. [Fonts and Texts](https://github.com/SwatiMaurya08/css-notes/wiki/CSS-Fonts-and-Texts)
 
 
