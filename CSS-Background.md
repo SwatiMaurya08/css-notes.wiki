@@ -25,6 +25,7 @@ Live Demo
 ```
 
 **Set the Background Image**
+
 Example
 ```html
 <html>
